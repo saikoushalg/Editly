@@ -1,0 +1,11 @@
+{
+  "name": "editly-monorepo",
+  "private": true,
+  "workspaces": [
+    "frontend"
+  ],
+  "scripts": {
+    "build:wasm": "cd image-wasm && wasm-pack build --target web --out-dir ../frontend/public/pkg",
+    "dev": "cd frontend && npm run dev"
+  }
+}

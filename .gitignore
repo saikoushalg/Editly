@@ -30,3 +30,50 @@ go.work.sum
 # Editor/IDE
 # .idea/
 # .vscode/
+
+node_modules/
+
+# Rust
+/target/
+**/target/
+Cargo.lock
+
+# WASM build output
+/frontend/public/pkg/
+
+# Node
+node_modules/
+
+# Next.js
+/.next/
+/frontend/.next/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+
+# Editor/IDE
+.vscode/
+.idea/
+
+# Others
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+coverage.*
+*.coverprofile
+profile.cov
+# vendor/
+go.work
+go.work.sum
